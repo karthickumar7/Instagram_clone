@@ -1,0 +1,328 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://i.pravatar.cc/150?img=12"
+      },
+      "image": "https://picsum.photos/id/10/600/600",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_styles",
+        "profile_pic": "https://i.pravatar.cc/150?img=25"
+      },
+      "image": "https://picsum.photos/id/1005/600/600",
+      "caption": "Morning coffee ☕",
+      "likes": 230,
+      "comments": [
+        {
+          "user": "david_01",
+          "comment": "Need this right now 😭"
+        },
+        {
+          "user": "sophia",
+          "comment": "So aesthetic!"
+        }
+      ],
+      "timestamp": "2025-03-01T09:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "traveler_x",
+        "profile_pic": "https://i.pravatar.cc/150?img=36"
+      },
+      "image": "https://picsum.photos/id/1015/600/600",
+      "caption": "Lost in the mountains 🏔️",
+      "likes": 542,
+      "comments": [
+        {
+          "user": "leo_77",
+          "comment": "This view is unreal!"
+        },
+        {
+          "user": "nina",
+          "comment": "Adding this to my travel list ✈️"
+        }
+      ],
+      "timestamp": "2025-03-15T18:40:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "foodie_queen",
+        "profile_pic": "https://i.pravatar.cc/150?img=45"
+      },
+      "image": "https://picsum.photos/id/1080/600/600",
+      "caption": "Dessert time 🍰",
+      "likes": 311,
+      "comments": [
+        {
+          "user": "mike_dev",
+          "comment": "Save me a piece 😂"
+        },
+        {
+          "user": "anna",
+          "comment": "Looks delicious!"
+        }
+      ],
+      "timestamp": "2025-04-05T20:10:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "fitness_freak",
+        "profile_pic": "https://i.pravatar.cc/150?img=52"
+      },
+      "image": "https://picsum.photos/id/1003/600/600",
+      "caption": "Morning workout 💪",
+      "likes": 654,
+      "comments": [
+        {
+          "user": "ronnie",
+          "comment": "Motivation 🔥"
+        },
+        {
+          "user": "karen_fit",
+          "comment": "Keep grinding!"
+        }
+      ],
+      "timestamp": "2025-04-12T06:45:00Z"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "city_lights",
+        "profile_pic": "https://i.pravatar.cc/150?img=58"
+      },
+      "image": "https://picsum.photos/id/1011/600/600",
+      "caption": "Night vibes 🌃",
+      "likes": 431,
+      "comments": [
+        {
+          "user": "jake",
+          "comment": "This looks cinematic!"
+        },
+        {
+          "user": "mia_22",
+          "comment": "Love the lights ✨"
+        }
+      ],
+      "timestamp": "2025-04-18T22:12:00Z"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "music_world",
+        "profile_pic": "https://i.pravatar.cc/150?img=63"
+      },
+      "image": "https://picsum.photos/id/1025/600/600",
+      "caption": "Music heals everything 🎧",
+      "likes": 289,
+      "comments": [
+        {
+          "user": "sam_music",
+          "comment": "True words ❤️"
+        },
+        {
+          "user": "oliver",
+          "comment": "Favorite playlist?"
+        }
+      ],
+      "timestamp": "2025-04-20T13:20:00Z"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "coding_ninja",
+        "profile_pic": "https://i.pravatar.cc/150?img=68"
+      },
+      "image": "https://picsum.photos/id/180/600/600",
+      "caption": "Late night debugging 💻",
+      "likes": 778,
+      "comments": [
+        {
+          "user": "dev_ash",
+          "comment": "The pain is real 😂"
+        },
+        {
+          "user": "frontend_girl",
+          "comment": "Console.log saves lives"
+        }
+      ],
+      "timestamp": "2025-04-25T01:05:00Z"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "ocean_eye",
+        "profile_pic": "https://i.pravatar.cc/150?img=41"
+      },
+      "image": "https://picsum.photos/id/1016/600/600",
+      "caption": "Ocean breeze 🌊",
+      "likes": 350,
+      "comments": [
+        {
+          "user": "ella",
+          "comment": "Peaceful view 😍"
+        },
+        {
+          "user": "maxwell",
+          "comment": "Need a vacation ASAP"
+        }
+      ],
+      "timestamp": "2025-04-28T16:32:00Z"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "106",
+      "username": "city_lights",
+      "profile_pic": "https://i.pravatar.cc/150?img=58"
+    },
+    {
+      "id": "108",
+      "username": "coding_ninja",
+      "profile_pic": "https://i.pravatar.cc/150?img=68"
+    },
+    {
+      "id": "103",
+      "username": "traveler_x",
+      "profile_pic": "https://i.pravatar.cc/150?img=36"
+    }
+  ],
+  "profile": [
+    {
+      "id": "7",
+      "name": "Karthick",
+      "username": "karthick.___7",
+      "profile_pic": "./src/assets/take.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://i.pravatar.cc/150?img=12"
+      },
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_styles",
+        "profile_pic": "https://i.pravatar.cc/150?img=25"
+      },
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "traveler_x",
+        "profile_pic": "https://i.pravatar.cc/150?img=36"
+      },
+      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "foodie_queen",
+        "profile_pic": "https://i.pravatar.cc/150?img=45"
+      },
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "fitness_freak",
+        "profile_pic": "https://i.pravatar.cc/150?img=19"
+      },
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "city_lights",
+        "profile_pic": "https://i.pravatar.cc/150?img=58"
+      },
+      "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "music_world",
+        "profile_pic": "https://i.pravatar.cc/150?img=63"
+      },
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "coding_ninja",
+        "profile_pic": "https://i.pravatar.cc/150?img=68"
+      },
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "ocean_eye",
+        "profile_pic": "https://i.pravatar.cc/150?img=54"
+      },
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+    }
+  ],
+  "followers": [
+    {
+      "id": "A-bmg0_rbsA",
+      "username": "city_lights",
+      "profile_pic": "https://i.pravatar.cc/150?img=58"
+    },
+    {
+      "id": "InD1rY_vD3o",
+      "username": "traveler_x",
+      "profile_pic": "https://i.pravatar.cc/150?img=36"
+    },
+    {
+      "id": "fdGI0LQ3U5U",
+      "username": "coding_ninja",
+      "profile_pic": "https://i.pravatar.cc/150?img=68"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

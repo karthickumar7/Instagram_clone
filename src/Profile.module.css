@@ -1,0 +1,149 @@
+/* page center */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #fafafa;
+}
+
+/* profile card */
+.card {
+  width: 320px;
+  padding: 25px;
+
+  background: white;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* profile image */
+.avatar {
+  width: 110px;
+  height: 110px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 3px solid #ff4f8b;
+  padding: 3px;
+}
+
+/* username */
+.username {
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* name */
+.name {
+  color: gray;
+  margin-top: 4px;
+}
+
+/* button */
+.btn {
+  margin-top: 15px;
+  padding: 8px 18px;
+
+  border: none;
+  border-radius: 20px;
+
+  background: #0095f6;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #007cd1;
+}
+
+/* loading */
+.loading {
+  font-size: 18px;
+  color: gray;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Profile card */
+.card {
+  width: 320px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Profile image */
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4338ca;
+}
+
+/* Followers section */
+.followers {
+  width: 320px;
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Each follower row */
+.followerItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.followerItem:last-child {
+  border-bottom: none;
+}
+
+.followerItem p {
+  margin: 0;
+}
